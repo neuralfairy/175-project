@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "sync:landing": "node scripts/sync-salescentri-landing.mjs",
+    "prebuild": "node scripts/sync-salescentri-landing.mjs",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "apex": "apollo-marketing.com",
+  "displayName": "Apollo Marketing",
+  "tagline": "Lead management and sales automation",
+  "websiteUrl": "https://apollo-marketing.com/",
+  "privacyUrl": "https://apollo-marketing.com/privacy-policy",
+  "logoUrl": "https://apollo-marketing.com/favicon.png",
+  "faviconUrl": "https://apollo-marketing.com/favicon.png",
+  "theme": {
+    "ink": "#111827",
+    "brand": "#2563eb",
+    "sky": "#eff6ff",
+    "text": "#374151",
+    "muted": "#6b7280",
+    "line": "#e5e7eb",
+    "gradient": "linear-gradient(135deg,#1d4ed8,#1e3a8a)",
+    "pageBackground": "linear-gradient(180deg,#eff6ff,#ffffff 80%)"
+  },
+  "updatedAt": "2026-12-18T16:29:45.012Z"
+}
